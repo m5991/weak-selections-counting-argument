@@ -127,6 +127,9 @@ selections for *countable* closed discrete sets can be extended (Corollary 3.6).
 to Question 7 for normal spaces. If X is normal and strongly zero-dimensional, that is, ultranormal, this
 is a special case of Question 12 of the survey.
 
+*Added later on 30 December 2026:* the answer for normal spaces is also no, see
+[weak-selections-normal-space](https://github.com/m5991/weak-selections-normal-space).
+
 ## 8. The words "strongly zero-dimensional"
 
 The survey calls a space strongly zero-dimensional "if its covering dimension is zero". For completely

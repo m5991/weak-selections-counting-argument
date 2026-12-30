@@ -18,8 +18,9 @@ continuous weak selection for X.
 
 **So the answer is no**, for zero-dimensional spaces and also for strongly zero-dimensional spaces in the
 usual sense for completely regular spaces (see below). We found no earlier answer. The space is not
-normal, and we do not know the answer for normal spaces. For normal strongly zero-dimensional spaces it is
-a special case of Question 12 of the survey.
+normal. For normal spaces the answer is also no, by a different example and a different argument: see
+[weak-selections-normal-space](https://github.com/m5991/weak-selections-normal-space) (added later on 30
+December 2026).
 
 * [PROOF.md](PROOF.md): the complete proof, about two pages.
 * [CountingSelections.lean](CountingSelections.lean): the same proof in Lean 4 with Mathlib. The theorem
